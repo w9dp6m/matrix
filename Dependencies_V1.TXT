@@ -1,0 +1,21 @@
+DEPENDENCY RECORD (DRAFT - prep lane, not Solomon-facing final)
+App: matrix
+Repo: matrix
+Sources read:
+  - Census: /home/hatch/workspace/Github_Analysis_V1/Census/matrix.JSON (193 files listed)
+  - Remote code via GitHub API (read-only): 31 program files read, 0 manifest file(s) read
+
+LIBRARIES:
+  - ws - version not pinned in code or records (evidence: lib/holoplaycore.module.js)
+
+COMPANION APPLICATIONS:
+  - .github (named in code, evidence: lib/gpu-buffer.js:5)
+
+MODELS:
+  - none - this app loads no model named in its code or records
+
+PROGRAMS CALLED:
+  - none proven - no external program invocation found in the program files read
+
+UNPROVEN:
+  - library versions not shown as pinned above were not pinned anywhere in the code or manifests read - not guessed
