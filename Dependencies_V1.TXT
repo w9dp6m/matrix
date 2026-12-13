@@ -1,4 +1,4 @@
-DEPENDENCY RECORD (DRAFT - prep lane, not Solomon-facing final)
+DEPENDENCY RECORD (DRAFT - prep lane, not operator-facing final)
 App: matrix
 Repo: matrix
 Sources read:
